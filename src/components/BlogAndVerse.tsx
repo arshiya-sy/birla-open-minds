@@ -381,7 +381,7 @@ export default function BlogAndVerse({ onOpenModal }: BlogAndVerseProps) {
                     <p className="font-bold text-slate-900">Birla Open Minds International School, Bangalore</p>
                     <p className="text-slate-500 text-[10px] font-medium">Education & School Campus</p>
                     <p className="text-slate-600 line-clamp-1">
-                      🎓 Modern lakeside campus, Sarjapur Road. Top-tier Infrastructure, smart learning hubs, co-curricular arts & global standards.
+                    🎓 Modern campus in KR Puram, Bengaluru. Top-tier infrastructure, smart learning hubs, co-curricular arts & global learning standards.
                     </p>
                   </div>
 
@@ -392,7 +392,7 @@ export default function BlogAndVerse({ onOpenModal }: BlogAndVerseProps) {
               {/* Mobile Bio */}
               <div className="text-[10px] text-slate-700 font-sans mt-1.5 pt-1.5 border-t border-slate-100 sm:hidden leading-tight">
                 <p className="font-bold text-slate-900">Birla Open Minds School, Bangalore</p>
-                <p className="text-slate-600 mt-0.5">🎓 Lakeside Campus, Sarjapur Road. Modern, futuristic schooling aligned with NEP.</p>
+                <p className="text-slate-600 mt-0.5">🎓 KR Puram Campus, Bengaluru. Modern, future-ready schooling aligned with NEP.</p>
               </div>
             </div>
 
@@ -664,10 +664,10 @@ export default function BlogAndVerse({ onOpenModal }: BlogAndVerseProps) {
                       <div className="p-4 bg-orange-50/50 border border-orange-100 rounded-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                         <div>
                           <span className="text-[10px] font-extrabold text-orange-700 uppercase tracking-widest block mb-0.5">Admissions Coordinator</span>
-                          <span className="font-sans font-bold text-base text-gray-900">+91 80 2345 6789</span>
+                          <span className="font-sans font-bold text-base text-gray-900">+91 8123264957 </span>
                         </div>
                         <a 
-                          href="tel:+918023456789"
+                          href="tel:+91812324957"
                           className="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-white rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-colors shadow-4xs"
                         >
                           <Phone className="w-3.5 h-3.5" /> Call Now
@@ -677,10 +677,10 @@ export default function BlogAndVerse({ onOpenModal }: BlogAndVerseProps) {
                       <div className="p-4 bg-blue-50/50 border border-blue-100 rounded-2xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                         <div>
                           <span className="text-[10px] font-extrabold text-blue-700 uppercase tracking-widest block mb-0.5">Office Support Desk</span>
-                          <span className="font-sans font-bold text-base text-gray-900">+91 80 9876 5432</span>
+                          <span className="font-sans font-bold text-base text-gray-900">+91 8123033949</span>
                         </div>
                         <a 
-                          href="tel:+918098765432"
+                          href="tel:+918123033949"
                           className="px-4 py-2 bg-blue-900 hover:bg-blue-800 text-white rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-colors shadow-4xs"
                         >
                           <Phone className="w-3.5 h-3.5" /> Call Now
