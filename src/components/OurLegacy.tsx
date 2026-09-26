@@ -23,15 +23,15 @@ export default function OurLegacy() {
       bgImage: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786445055/WhatsApp_Image_2026-08-11_at_4.12.37_PM_w7tjrh.jpg',
       avatar: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786445055/WhatsApp_Image_2026-08-11_at_4.12.37_PM_w7tjrh.jpg'
     },
-    // {
-    //   id: 'principal',
-    //   category: 'LEADERSHIP',
-    //   subtitle: 'Executive Voices',
-    //   title: 'U.P Binoy',
-    //   message: 'Nurturing curiosity, character, and community to guide our students towards dynamic global futures.',
-    //   bgImage: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786358060/U.P_Binoy_kdza25.jpg',
-    //   avatar: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786358060/U.P_Binoy_kdza25.jpg'
-    // }
+    {
+      id: 'principal',
+      category: 'LEADERSHIP',
+      subtitle: 'Executive Voices',
+      title: 'U.P Binoy',
+      message: 'Nurturing curiosity, character, and community to guide our students towards dynamic global futures.',
+      bgImage: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786358060/U.P_Binoy_kdza25.jpg',
+      avatar: 'https://res.cloudinary.com/dspezarxg/image/upload/v1786358060/U.P_Binoy_kdza25.jpg'
+    }
   ];
 
   const paragraph1 = "Birla Open Minds International School, KR Puram, is part of the illustrious Birla Education ecosystem, an institution synonymous with excellence, trust, and innovation in education. Our legacy is built on the vision of creating schools that combine academic rigor with creative exploration, Indian values with global perspective, and structure with flexibility.";
@@ -85,11 +85,8 @@ export default function OurLegacy() {
                 Executive Voices
               </h3>
               <p className="font-sans text-xs sm:text-sm md:text-base text-[#1E60E2] font-semibold leading-relaxed max-w-5xl pt-0.5">
-                Messages from Vice Chairperson
-              </p>
-              {/* <p className="font-sans text-xs sm:text-sm md:text-base text-[#1E60E2] font-semibold leading-relaxed max-w-5xl pt-0.5">
                 Messages from Vice Chairperson &amp; Principal
-              </p> */}
+              </p>
             </div>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 max-w-md">

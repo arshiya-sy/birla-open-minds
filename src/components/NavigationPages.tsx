@@ -15,6 +15,13 @@ interface NavigationPagesProps {
   onOpenModal: (type: 'calendar' | 'careers' | 'store' | 'donate' | 'tour' | 'contact' | 'search' | 'virtual-tour') => void;
 }
 
+// Public path to the single, official Mandatory Disclosure PDF (contains links to all
+// individual statutory certificates). This file does not exist yet.
+// TODO: Add final Mandatory Disclosure PDF when provided by school.
+// Once available, simply drop it at: public/documents/mandatory-disclosure.pdf
+// No further code changes are needed — the button below will start working automatically.
+const MANDATORY_DISCLOSURE_PDF = '/documents/mandatory-disclosure.pdf';
+
 const HorizontalChalkboardBackground = ({ sectionIdx }: { sectionIdx: number }) => {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none select-none z-0">
@@ -839,6 +846,28 @@ export default function NavigationPages({ sectionKey, onClose, onOpenModal }: Na
               >
                 Go directly to Blog panel
               </button>
+            </div>
+          </div>
+        );
+
+      case 'About - Mandatory Disclosure':
+        return (
+          <div className="space-y-8 max-w-3xl mx-auto text-center font-sans">
+            <p className="text-gray-650 text-sm md:text-base leading-relaxed font-light">
+              As required by regulatory guidelines, Birla Open Minds International School (BOMIS)
+              publishes its Mandatory Disclosure document below, along with the school's statutory
+              registration, recognition, and safety certificates.
+            </p>
+            <div className="flex justify-center pt-4">
+              <a
+                href={MANDATORY_DISCLOSURE_PDF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2.5 px-8 py-3.5 bg-orange-600 hover:bg-orange-700 text-white text-xs font-bold uppercase tracking-widest rounded-full shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all focus:outline-none cursor-pointer"
+              >
+                <FileText className="w-4 h-4" />
+                <span>Mandatory Disclosure</span>
+              </a>
             </div>
           </div>
         );

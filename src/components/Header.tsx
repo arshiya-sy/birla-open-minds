@@ -21,7 +21,7 @@ export default function Header({ onOpenModal, onNavigateSection, underlineLinks,
     },
     { 
       label: 'About', 
-      links: ['Testimonials and Reviews', 'Faculty & Staff'] 
+      links: ['Testimonials and Reviews', 'Faculty & Staff', 'Mandatory Disclosure'] 
     },
     { 
       label: 'Academics', 

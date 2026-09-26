@@ -43,6 +43,23 @@ export default function App() {
     window.speechSynthesis.speak(utterance);
   };
 
+  // Deep-link support for the Mandatory Disclosure page only. This project has no router,
+  // so this is intentionally scoped to this one path and does not affect any other section.
+  useEffect(() => {
+    if (window.location.pathname === '/mandatory-disclosure') {
+      setSelectedDeptSection('About - Mandatory Disclosure');
+    }
+    const handlePopState = () => {
+      if (window.location.pathname === '/mandatory-disclosure') {
+        setSelectedDeptSection('About - Mandatory Disclosure');
+      } else {
+        setSelectedDeptSection(null);
+      }
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
   useEffect(() => {
     if (accessibilitySettings.screenReaderEnabled && selectedDeptSection) {
       import('./data/departments').then(({ departmentInfo }) => {
@@ -86,6 +103,13 @@ export default function App() {
       return;
     }
     setSelectedDeptSection(section);
+    // Keep the URL bar in sync only for the Mandatory Disclosure page; every other section
+    // continues to work exactly as before (no URL change).
+    if (section === 'About - Mandatory Disclosure') {
+      window.history.pushState({}, '', '/mandatory-disclosure');
+    } else if (window.location.pathname === '/mandatory-disclosure') {
+      window.history.pushState({}, '', '/');
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
@@ -122,7 +146,12 @@ export default function App() {
           <Suspense fallback={null}>
             <NavigationPages
               sectionKey={selectedDeptSection}
-              onClose={() => setSelectedDeptSection(null)}
+              onClose={() => {
+                setSelectedDeptSection(null);
+                if (window.location.pathname === '/mandatory-disclosure') {
+                  window.history.pushState({}, '', '/');
+                }
+              }}
               onOpenModal={handleOpenModal}
             />
           </Suspense>
